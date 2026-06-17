@@ -1,0 +1,69 @@
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio cache files
+.vs/
+
+# .NET Core / .NET 10 specific
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# BuildHost artifacts (may appear in .NET 10 projects) [citation:5]
+**/BuildHost-net472/
+**/BuildHost-netcore/
+
+# NuGet Packages
+*.nupkg
+*.snupkg
+
+# MSBuild Binary and Structured Log
+*.binlog
+
+# Test results
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+*.coverage
+*.coveragexml
+
+# Rider / JetBrains
+*.sln.iml
+.idea/
+
+# VS Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# Node.js (if using frontend tools)
+node_modules/
+
+# Windows thumbnail cache
+Thumbs.db
+Desktop.ini
+
+# macOS metadata
+.DS_Store
