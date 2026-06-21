@@ -9,7 +9,6 @@
 
     <ItemGroup>
       <Folder Include="Hard\" />
-      <Folder Include="Middle\" />
     </ItemGroup>
 
 </Project>
